@@ -1,8 +1,4 @@
 # Studi kasus: Evakuasi Gedung H POLBAN - korsleting panel listrik Lantai 3
-# Graf multi-lantai: L1 (12 node) + L2 (17 node) + L3 (18 node) + 1 node goal virtual = 48 node, 53 edge
-# ID node = lantai*100 + nomor node pada denah (mis. 313 = node 13 lantai 3). Node 900 = titik kumpul (super-sink).
-# ASUMSI (ganti dengan data terukur): kapasitas per tipe edge, bobot awal edge yang pada denah L3 sudah 99 (disamakan dengan L2), bobot edge antar-lantai & ke goal = 1.0.
-# pos = koordinat piksel denah x skala per lantai (sumbu y dibalik agar utara di atas); hanya pendekatan visual.
 
 case_id: "case_11_gedung_h_korsleting_panel"
 title: "Evakuasi Darurat Gedung H: Ledakan Panel Listrik Lantai 3 Menutup Jalur Tangga Utama"
