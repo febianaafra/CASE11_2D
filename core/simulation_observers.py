@@ -54,7 +54,7 @@ class TraceExportObserver(SimulationObserver):
         self.solver = solver
 
     def on_complete(self, result: SimulationResult) -> None:
-        filename = f"output_{result.metadata['case_id']}.json"
+        filename = f"output_{result.metadata['case_id']}_{result.algorithm_name}.json"
         saved_path = self.solver.export_trace_json(
             filename,
             metadata={**result.metadata, "algorithm": result.algorithm_name},
