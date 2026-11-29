@@ -42,6 +42,7 @@ Berkas skenario: cases/scenarios/case_11_korsleting_panel.yaml
 - D* Lite (pencarian mundur dari goal, hanya memperbaiki node yang berubah): algorithms/pathfinding/dstar_lite.py, kunci registry dstar_lite (alias dstar).
 
 Kelas DStarLite menuruni StaticDijkstra, sesuai aturan template. Penjelasan lengkap D* Lite ada di berkas DSTAR_LITE.md.
+
 ## Cara menjalankan (Windows, Command Prompt)
 
 Butuh Python 3.12 dan Git.
