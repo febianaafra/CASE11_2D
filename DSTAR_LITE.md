@@ -34,4 +34,3 @@ Hasil trace JSON disimpan di folder `output/` dengan nama `output_<case_id>_<Nam
 
 - Heuristik D* Lite bernilai nol (`h = 0`, fungsi `heuristic` di `dstar_lite.py`). Alasannya, koordinat `pos` di YAML hanya untuk visualisasi dan tidak sebanding dengan bobot edge. Secara teori heuristik nol sah (tidak negatif dan konsisten), dan hasil rute tetap benar.
 - YAML kasus memakai denah asli Gedung H (48 node), sedangkan template dosen berdeskripsi N=5.
-- Tiga tes lama (`test_dijkstra.py` dan `test_scenario_loader.py`) berisi angka khusus case_08 dan gagal pada case_11. Itu bukan bagian D* Lite.
