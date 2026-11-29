@@ -1,6 +1,8 @@
 import matplotlib.pyplot as plt
 import networkx as nx
 
+NODE_SIZE = 600
+
 
 class SimpleGraphVisualizer:
 
@@ -16,23 +18,21 @@ class SimpleGraphVisualizer:
         self, title: str, active_path=None, highlighted_edge=None
     ):
         """Menggambar snapshot kondisi graf saat ini."""
-        plt.figure(figsize=(8, 5))
+        plt.figure(figsize=(16, 9))
         plt.title(title, fontsize=12, fontweight="bold")
 
         # 1. Gambar Semua Node
         nx.draw_networkx_nodes(
             self.graph,
             self.pos,
-            node_size=700,
+            node_size=NODE_SIZE,
             node_color="lightblue",
             edgecolors="black",
         )
 
-        # Label Nama Node (misal: "0: Pos Damkar")
-        node_labels = {
-            node: f"{node}\n({data.get('label', '')})"
-            for node, data in self.graph.nodes(data=True)
-        }
+        # Label node: cukup nomor supaya tidak bertumpuk
+        # (nama tempat lengkap ada di 'label' pada file YAML)
+        node_labels = {node: str(node) for node in self.graph.nodes}
         nx.draw_networkx_labels(
             self.graph, self.pos, labels=node_labels, font_size=8
         )
@@ -44,16 +44,11 @@ class SimpleGraphVisualizer:
             edgelist=self.graph.edges(),
             edge_color="gray",
             arrows=True,
-            arrowsize=15,
+            arrowsize=12,
+            node_size=NODE_SIZE,
         )
 
-        # Label Bobot Edge (Jarak/Waktu)
-        edge_labels = nx.get_edge_attributes(self.graph, "weight")
-        nx.draw_networkx_edge_labels(
-            self.graph, self.pos, edge_labels=edge_labels, font_size=9
-        )
-
-        # 3. Highlight Edge Khusus (Misal: Edge yang tersumbat kerumunan -> Merah Tebal)
+        # 3. Highlight Edge Khusus (Misal: Edge yang tersumbat -> Merah Tebal)
         if highlighted_edge:
             nx.draw_networkx_edges(
                 self.graph,
@@ -62,7 +57,8 @@ class SimpleGraphVisualizer:
                 edge_color="red",
                 width=3,
                 arrows=True,
-                arrowsize=20,
+                arrowsize=16,
+                node_size=NODE_SIZE,
             )
 
         # 4. Highlight Rute Hasil Algoritma (Warna Hijau Tebal)
@@ -73,10 +69,23 @@ class SimpleGraphVisualizer:
                 self.pos,
                 edgelist=path_edges,
                 edge_color="green",
-                width=4,
+                width=3,
                 arrows=True,
-                arrowsize=20,
+                arrowsize=16,
+                node_size=NODE_SIZE,
             )
+
+        # 5. Label Bobot Edge (Jarak/Waktu): digambar paling akhir supaya
+        #    tidak tertutup garis, tulisan lurus, dengan latar putih tipis
+        edge_labels = nx.get_edge_attributes(self.graph, "weight")
+        nx.draw_networkx_edge_labels(
+            self.graph,
+            self.pos,
+            edge_labels=edge_labels,
+            font_size=8,
+            rotate=False,
+            bbox=dict(boxstyle="round,pad=0.12", fc="white", ec="none", alpha=0.9),
+        )
 
         plt.axis("off")
         plt.tight_layout()
