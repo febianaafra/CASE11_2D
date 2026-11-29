@@ -41,8 +41,7 @@ Berkas skenario: cases/scenarios/case_11_korsleting_panel.yaml
 - Dijkstra (baseline, hitung ulang dari awal setiap event): algorithms/pathfinding/static_dijkstra.py, kunci registry static_dijkstra (alias pathfinding).
 - D* Lite (pencarian mundur dari goal, hanya memperbaiki node yang berubah): algorithms/pathfinding/dstar_lite.py, kunci registry dstar_lite (alias dstar).
 
-Kelas DStarLite menuruni StaticDijkstra, sesuai aturan template. Penjelasan lengkap D* Lite ada di berkas README_DSTAR_LITE.md.
-
+Kelas DStarLite menuruni StaticDijkstra, sesuai aturan template. Penjelasan lengkap D* Lite ada di berkas DSTAR_LITE.md.
 ## Cara menjalankan (Windows, Command Prompt)
 
 Butuh Python 3.12 dan Git.
@@ -94,7 +93,7 @@ Tes otomatis: python -m pytest menjalankan 54 tes, semuanya lulus (termasuk 46 t
 
 ```
 README.md                         Dokumen ini
-README_DSTAR_LITE.md              Penjelasan dan hasil D* Lite
+DSTAR_LITE.md                     Penjelasan dan hasil D* Lite
 TUTORIAL.md, GLOSSARY.md, CASESS.md   Dokumen dari dosen
 requirements.txt
 config/settings.py                Path dan skenario bawaan
