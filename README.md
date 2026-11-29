@@ -19,9 +19,9 @@ Anggota:
 
 Pembagian pekerjaan:
 1. Dijkstra dan denah: Muhammad Ziddan
-2. D* Lite dan denah:  Fidella Rafida Ariani
-3. YAML dan denah: Fathia Indira Salsabila
-4. Laporan dan video: Febiana Afra Nabila Rachman
+2. D* Lite dan Fishbone:  Fidella Rafida Ariani
+3. Laporan dan denah: Fathia Indira Salsabila
+4. YAML dan video: Febiana Afra Nabila Rachman
 
 ## Studi kasus
 
