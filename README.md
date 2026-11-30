@@ -1,4 +1,4 @@
-# Evakuasi Darurat Gedung H POLBAN: Dijkstra vs D* Lite
+# Tugas Besar Matematika Diskrit Lanjut: Case 11, Evakuasi Darurat Gedung H POLBAN
 
 Tugas Besar Matematika Diskrit Lanjut, Case 11. Repositori ini berisi simulasi pathfinding saat panel listrik Lantai 3 Gedung H, Politeknik Negeri Bandung, meledak dan menutup jalur evakuasi utama. Dua algoritma dibandingkan: **Dijkstra** (klasik, baseline) dan **D\* Lite** (lanjut, SOTA). Kerangka kode berasal dari template dosen (matdis-tubes-2026-master).
 
