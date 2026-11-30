@@ -28,7 +28,7 @@ Pada 30 Oktober 2025, Polban bersama Damkar Bandung Barat menggelar Pelatihan da
 Penghuni ruang H-304 (Lantai 3) harus menuju titik kumpul di luar gedung. Panel listrik di koridor Lantai 3 meledak sehingga koridor utara, tangga utama, dan lift tertutup. Rute dialihkan lewat Tangga Darurat 1 turun ke Lantai 2, Lantai 1, lalu titik kumpul.
 
 ### Analisis fishbone
-![Diagram fishbone evakuasi Lantai 3 Gedung H](docs/fishbone.jpg)
+![Diagram fishbone evakuasi Lantai 3 Gedung H](docs/fishbone.jpeg) 
 Penyebab terhambatnya evakuasi Lantai 3 dikelompokkan dalam 6 kategori: Manusia, Metode, Mesin (panel), Material, Infrastruktur, dan Lingkungan. Empat akar masalah dipilih untuk dimodelkan ke graf karena bisa diterjemahkan menjadi struktur graf atau bobot edge:
 
 | Akar masalah | Wujud di model graf |
