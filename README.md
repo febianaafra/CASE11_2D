@@ -49,6 +49,9 @@ Gedung H tiga lantai diubah menjadi graf berarah berbobot dan disimpan sebagai b
 - **Bobot**: ukuran jarak atau waktu tempuh edge.
 - Titik awal: node **300** (H-304, Lantai 3). Tujuan: node **900** (titik kumpul).
 - Penomoran: 3xx untuk Lantai 3, 2xx untuk Lantai 2, 1xx untuk Lantai 1, 900 untuk titik kumpul.
+![Denah Lantai 3 Gedung H](docs/LANTAI_3.png)
+![Denah Lantai 2 Gedung H](docs/LANTAI_2.png) 
+![Denah Lantai 1 Gedung H](docs/LANTAI_1.png) 
 
 ### Ukuran graf: 48 vertex dan 53 edge
 
